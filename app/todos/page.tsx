@@ -1,10 +1,12 @@
 // ISR - Revalidate ทุก 60 วินาที
+import { dynamic } from './../realtime/page';
 
 type Todo = {
   id: number
   title: string
   completed: boolean
 }
+// export const dynamic = 'force-static'
 
 async function getTodos() {
   const res = await fetch("https://jsonplaceholder.typicode.com/todos?_limit=10", {
