@@ -73,8 +73,6 @@ export default function ContactPage() {
                         // onChange={(e) => setEmail(e.target.value)}
                         type="email"
                         id="email"
-                        type="email"
-                        id="email"
                         name="email"
                         required
                         className="w-full p-2 border rounded focus:ring-2 focus:ring-blue-500"
